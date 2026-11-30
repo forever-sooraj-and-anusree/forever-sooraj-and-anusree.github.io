@@ -1,4 +1,4 @@
-﻿# Wedding invitation
+# Wedding invitation
 
 Open index.html in a browser, or use the VS Code Live Server extension. No installation or build is required.
 
