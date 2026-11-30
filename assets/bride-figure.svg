@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 270 330" role="img" aria-label="Illustration of the bride in a Kerala set-saree with jasmine in her hair">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="58%" r="70%"><stop offset="0" stop-color="#fdfbf4"/><stop offset=".6" stop-color="#f1f2e8"/><stop offset="1" stop-color="#e2e6d6"/></radialGradient>
+    <g id="j"><circle r="3.2" fill="#fffdf6" stroke="#cfc8b2" stroke-width=".6"/><circle r="1.1" fill="#e4c766"/></g>
+  </defs>
+  <rect width="270" height="330" fill="url(#bg)"/>
+  <path d="M14 330V150A121 121 0 0 1 256 150V330" fill="none" stroke="#b8913a" stroke-opacity=".45"/>
+  <circle cx="135" cy="150" r="92" fill="#e9e4cf" opacity=".55"/>
+  <ellipse cx="135" cy="322" rx="66" ry="5" fill="#cfd4c0" opacity=".7"/>
+
+  <!-- hair behind -->
+  <ellipse cx="135" cy="80" rx="26" ry="29" fill="#241d1a"/>
+
+  <!-- saree skirt with pleats and kasavu border -->
+  <path d="M102 164L168 164Q180 240 189 316L81 316Q90 240 102 164Z" fill="#fdfaf0" stroke="#8a9470" stroke-width="1.1"/>
+  <path d="M126 196L117 316M132 196L127 316M138 196L137 316M144 196L147 316M150 196L157 316" stroke="#e0d6b8" stroke-width="1.2"/>
+  <path d="M82.2 302L187.8 302L188.7 312L81.3 312Z" fill="#b8913a"/>
+  <path d="M83 296L187 296" stroke="#b8913a" stroke-width="1"/>
+
+  <!-- arms with elbow-length blouse sleeves and gold bangles -->
+  <path d="M102 122Q90 160 88 202L101 204Q106 165 114 132Z" fill="#c98e68"/>
+  <path d="M168 122Q180 160 182 202L169 204Q164 165 156 132Z" fill="#c98e68"/>
+  <path d="M102 122Q95 140 93 154L108 156Q110 142 114 131Z" fill="#5d6847"/>
+  <path d="M168 122Q175 140 177 154L162 156Q160 142 156 131Z" fill="#5d6847"/>
+  <path d="M93 152L108 154" stroke="#b8913a" stroke-width="3"/>
+  <path d="M177 152L162 154" stroke="#b8913a" stroke-width="3"/>
+  <path d="M88 191L102 192M88 196L102 197" stroke="#b8913a" stroke-width="2"/>
+  <path d="M182 191L168 192M182 196L168 197" stroke="#b8913a" stroke-width="2"/>
+  <circle cx="94" cy="210" r="7" fill="#c98e68"/>
+  <circle cx="176" cy="210" r="7" fill="#c98e68"/>
+
+  <!-- neck, blouse -->
+  <rect x="128" y="92" width="14" height="16" fill="#bd8360"/>
+  <path d="M100 124Q104 108 124 104L146 104Q166 108 170 124L168 168L102 168Z" fill="#5d6847"/>
+  <path d="M123 104Q135 126 147 104Z" fill="#c98e68"/>
+
+  <!-- palakka necklace -->
+  <path d="M123 105Q135 125 147 105" fill="none" stroke="#b8913a" stroke-width="2.4"/>
+  <path d="M118 110Q135 150 152 110" fill="none" stroke="#b8913a" stroke-width="1.6"/>
+  <circle cx="124.8" cy="122.8" r="2.4" fill="#3f8a5a" stroke="#b8913a"/><circle cx="129.9" cy="128.2" r="2.4" fill="#b3313a" stroke="#b8913a"/>
+  <circle cx="140.1" cy="128.2" r="2.4" fill="#b3313a" stroke="#b8913a"/><circle cx="145.2" cy="122.8" r="2.4" fill="#3f8a5a" stroke="#b8913a"/>
+  <circle cx="135" cy="134" r="4" fill="#b3313a" stroke="#b8913a" stroke-width="1.5"/>
+
+  <!-- pallu draped over the left shoulder, down to the waist -->
+  <path d="M101 122Q106 110 119 108L128 170L103 170Z" fill="#fdfaf0" stroke="#8a9470" stroke-width=".8"/>
+  <path d="M119 108L128 170" stroke="#b8913a" stroke-width="5"/>
+  <path d="M103 170H128" stroke="#b8913a" stroke-width="3"/>
+
+  <!-- head -->
+  <ellipse cx="135" cy="75" rx="20" ry="23" fill="#c98e68"/>
+  <path d="M113 76Q111 46 135 45Q159 46 157 76Q153 57 137 55Q135 50 133 55Q117 57 113 76Z" fill="#241d1a"/>
+  <circle cx="135" cy="58" r="2" fill="#b8913a"/>
+  <!-- jhumka earrings -->
+  <circle cx="114.5" cy="87" r="2" fill="#b8913a"/><path d="M111 89.5H118L116.5 95H112.5Z" fill="#b8913a"/>
+  <circle cx="155.5" cy="87" r="2" fill="#b8913a"/><path d="M152 89.5H159L157.5 95H153.5Z" fill="#b8913a"/>
+
+  <!-- jasmine string in the hair -->
+  <g>
+    <use href="#j" xlink:href="#j" x="113" y="60"/><use href="#j" xlink:href="#j" x="110.5" y="67"/>
+    <use href="#j" xlink:href="#j" x="109" y="75"/><use href="#j" xlink:href="#j" x="108" y="83"/>
+    <use href="#j" xlink:href="#j" x="107" y="91"/><use href="#j" xlink:href="#j" x="106.5" y="99"/>
+    <use href="#j" xlink:href="#j" x="106" y="107"/><use href="#j" xlink:href="#j" x="105.5" y="115"/>
+    <use href="#j" xlink:href="#j" x="157" y="60"/><use href="#j" xlink:href="#j" x="159.5" y="67"/>
+    <use href="#j" xlink:href="#j" x="161" y="75"/>
+  </g>
+</svg>
